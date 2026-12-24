@@ -29,6 +29,8 @@ use fleetgo_rental
 db.createCollection("vehicles")
 show collections
 ```
+<img width="1917" height="947" alt="Screenshot 2026-12-24 170428" src="https://github.com/user-attachments/assets/45990e02-41ac-417a-8c32-7d51c0562b12" />
+
 **Expected:** Database `fleetgo_rental` and collection `vehicles` are created.
 
 ## Q2. Insert V101 using insertOne()
@@ -61,6 +63,9 @@ db.vehicles.insertOne({
 
 db.vehicles.findOne({ vehicleId: "V101" })
 ```
+<img width="1916" height="1077" alt="Screenshot 2026-12-24 170528" src="https://github.com/user-attachments/assets/11eb40e7-2655-4d3f-b22c-c33c9f7b3c3a" />
+<img width="1918" height="856" alt="Screenshot 2026-12-24 170554" src="https://github.com/user-attachments/assets/aa8444dd-3709-4ceb-a356-c87a278a75a0" />
+
 **Expected:** One document inserted successfully.
 
 ## Q3. Insert V102 to V110 using insertMany()
@@ -222,7 +227,24 @@ db.vehicles.insertMany([
 db.vehicles.countDocuments()
 db.vehicles.find().pretty()
 ```
+<img width="1913" height="1077" alt="Screenshot 2026-12-24 170800" src="https://github.com/user-attachments/assets/9eb648d8-3f2c-4ba9-97db-598f7f271f2b" />
+<img width="1918" height="1077" alt="Screenshot 2026-12-24 170819" src="https://github.com/user-attachments/assets/93f6e165-a5f8-4887-bae6-1a85cc0b498f" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-24 170829" src="https://github.com/user-attachments/assets/1bec3b73-e40e-4f50-bec6-f7716cef2ac6" />
+<img width="1918" height="1077" alt="Screenshot 2026-12-24 170837" src="https://github.com/user-attachments/assets/3c5d0502-90e0-4495-963d-9b422e0a6455" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-24 170854" src="https://github.com/user-attachments/assets/9dce9c79-b5a6-4929-a8a5-a6cb5d0420aa" />
+<img width="1907" height="1076" alt="Screenshot 2026-12-24 170903" src="https://github.com/user-attachments/assets/bac2bc85-28ba-4019-bc98-476c859d184b" />
+<img width="1830" height="1078" alt="Screenshot 2026-12-24 170911" src="https://github.com/user-attachments/assets/91b6ab8a-2ad6-45a3-bd98-1686aceaac21" />
+<img width="1918" height="1077" alt="Screenshot 2026-12-24 170918" src="https://github.com/user-attachments/assets/a216352a-856d-4751-90e6-d766ecaee2e1" />
+<img width="1912" height="1022" alt="Screenshot 2026-12-24 170932" src="https://github.com/user-attachments/assets/7a4c0278-372e-4836-afa7-1adad29865ec" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-24 170941" src="https://github.com/user-attachments/assets/6bc9fa01-b990-43e2-b928-0980e59b11b3" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-24 170949" src="https://github.com/user-attachments/assets/6c681f85-c738-4569-b764-38066942cf38" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-24 171014" src="https://github.com/user-attachments/assets/9383a453-b4a6-4a2b-8516-1123b1abda91" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-24 171024" src="https://github.com/user-attachments/assets/09318989-65b5-42bc-861d-ce6404539394" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-24 171030" src="https://github.com/user-attachments/assets/7a68116f-e77c-47a9-b5bc-edbb3b1bb95c" />
+<img width="1918" height="540" alt="Screenshot 2026-12-24 171044" src="https://github.com/user-attachments/assets/f01b49a1-3597-4bfb-af60-c7627d6dc39e" />
+
 **Expected:** Nine documents inserted. Total documents: 10.
+
 
 ## Q4. Verify V105 in MongoDB
 
@@ -234,6 +256,11 @@ In MongoDB Compass, use this filter:
 ```
 { vehicleId: "V105" }
 ```
+
+<img width="1833" height="560" alt="Screenshot 2026-12-24 171141" src="https://github.com/user-attachments/assets/c38978ab-a7b0-4ed7-9526-f731c143bfb5" />
+<img width="1892" height="1050" alt="Screenshot 2026-12-24 171211" src="https://github.com/user-attachments/assets/c11b50aa-f981-4d9f-ba3c-94cf83dfe011" />
+
+
 **Expected:** V105 – Creta document is displayed.
 
 ---
@@ -245,7 +272,13 @@ In MongoDB Compass, use this filter:
 ```
 db.vehicles.find({ category: { $eq: "SUV" } })
 
+<img width="1902" height="972" alt="Screenshot 2026-12-24 172913" src="https://github.com/user-attachments/assets/be3cb0da-b239-4010-8a27-57922bc8dfaf" />
+
+
 db.vehicles.find({ category: { $ne: "SUV" } })
+<img width="1902" height="1078" alt="Screenshot 2026-12-24 172928" src="https://github.com/user-attachments/assets/319b4e69-028d-4bb0-afbd-b2cfd3807db6" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-24 172951" src="https://github.com/user-attachments/assets/56b62760-1387-4400-a411-5c43438ffb3a" />
+
 ```
 **Expected counts:** 3 and 7.
 
