@@ -974,7 +974,6 @@ db.vehicles.find({
 <img width="905" height="1027" alt="Screenshot 2026-12-24 184831" src="https://github.com/user-attachments/assets/864bcef4-4d0d-43ba-9559-5499b3c4ebcf" />
 <img width="825" height="662" alt="Screenshot 2026-12-24 184840" src="https://github.com/user-attachments/assets/a4c2abc0-00d6-4990-90dd-5f442eb898c8" />
 
-
 **Verify deleted vehicles:**
 
 ```
@@ -985,12 +984,12 @@ db.vehicles.find({
 })
 ```
 
+
 **Display all remaining vehicles:**
 
 ```
 db.vehicles.find().sort({ vehicleId: 1 }).pretty()
 ```
-
 
 **Expected final count:** 8 documents.
 
