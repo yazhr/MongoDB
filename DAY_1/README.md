@@ -272,14 +272,13 @@ In MongoDB Compass, use this filter:
 ```
 db.vehicles.find({ category: { $eq: "SUV" } })
 
-<img width="1902" height="972" alt="Screenshot 2026-12-24 172913" src="https://github.com/user-attachments/assets/be3cb0da-b239-4010-8a27-57922bc8dfaf" />
-
 
 db.vehicles.find({ category: { $ne: "SUV" } })
+```
+<img width="1902" height="972" alt="Screenshot 2026-12-24 172913" src="https://github.com/user-attachments/assets/be3cb0da-b239-4010-8a27-57922bc8dfaf" />
 <img width="1902" height="1078" alt="Screenshot 2026-12-24 172928" src="https://github.com/user-attachments/assets/319b4e69-028d-4bb0-afbd-b2cfd3807db6" />
 <img width="1918" height="1078" alt="Screenshot 2026-12-24 172951" src="https://github.com/user-attachments/assets/56b62760-1387-4400-a411-5c43438ffb3a" />
 
-```
 **Expected counts:** 3 and 7.
 
 ## Q6. Greater than and greater than or equal to
@@ -289,6 +288,10 @@ db.vehicles.find({ dailyRate: { $gt: 2400 } })
 
 db.vehicles.find({ dailyRate: { $gte: 2800 } })
 ```
+<img width="1917" height="1077" alt="Screenshot 2026-12-24 173222" src="https://github.com/user-attachments/assets/07adc214-af8b-4abe-b351-24c6c4dc3a72" />
+<img width="1918" height="575" alt="Screenshot 2026-12-24 173343" src="https://github.com/user-attachments/assets/a8114b0a-02ed-4b74-b1bf-40e92b5ff70e" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-24 173358" src="https://github.com/user-attachments/assets/4c81a3e4-7759-4931-ba0e-57b6b8481978" />
+
 **Expected counts:** 5 and 4.
 
 ## Q7. Less than and less than or equal to
@@ -298,6 +301,10 @@ db.vehicles.find({ availableUnits: { $lt: 3 } })
 
 db.vehicles.find({ availableUnits: { $lte: 1 } })
 ```
+
+<img width="1912" height="1043" alt="Screenshot 2026-12-24 173659" src="https://github.com/user-attachments/assets/616ba50b-97e3-47af-899f-f78d12f8ca9e" />
+<img width="1911" height="955" alt="Screenshot 2026-12-24 173750" src="https://github.com/user-attachments/assets/8042791d-d429-4c13-a21d-053671424d4c" />
+
 **Expected counts:** 4 and 3.
 
 ## Q8. Range query using $gte and $lte
@@ -310,6 +317,9 @@ db.vehicles.find({
     }
 })
 ```
+<img width="1918" height="1077" alt="Screenshot 2026-12-24 175010" src="https://github.com/user-attachments/assets/0dbf7cfb-3cc3-4c1b-9fa9-bc5e7534faf3" />
+<img width="1918" height="882" alt="Screenshot 2026-12-24 175027" src="https://github.com/user-attachments/assets/fdc5aaa9-dc46-42f0-94e9-608ceaabfd7f" />
+
 **Expected count:** 6.
 
 ## Q9. Using $in and $nin
@@ -323,6 +333,10 @@ db.vehicles.find({
     category: { $nin: ["Hatchback", "Sedan"] }
 })
 ```
+
+<img width="1467" height="966" alt="Screenshot 2026-12-24 175309" src="https://github.com/user-attachments/assets/869595d4-089a-4caa-b86a-89ff00ec4da0" />
+<img width="1918" height="937" alt="Screenshot 2026-12-24 175324" src="https://github.com/user-attachments/assets/39e19104-c4f2-4560-b370-4dd0c5391e83" />
+
 **Expected counts:** 4 and 6.
 
 ## Q10. Using $and
@@ -336,6 +350,10 @@ db.vehicles.find({
     ]
 })
 ```
+
+<img width="662" height="1015" alt="Screenshot 2026-12-24 175627" src="https://github.com/user-attachments/assets/31d44ea1-77cd-4862-8f26-8f12cfaec071" />
+<img width="955" height="887" alt="Screenshot 2026-12-24 175649" src="https://github.com/user-attachments/assets/918e523c-14b2-482d-a47c-1c9a94d5c265" />
+
 **Expected count:** 5.
 
 ## Q11. Using $or
@@ -348,6 +366,9 @@ db.vehicles.find({
     ]
 })
 ```
+
+<img width="1091" height="945" alt="Screenshot 2026-12-24 175753" src="https://github.com/user-attachments/assets/b00bc6c9-0e3a-45c5-804a-07461329842a" />
+
 **Expected count:** 3.
 
 ## Q12. Using regular expressions
@@ -361,6 +382,9 @@ db.vehicles.find({
     name: { $regex: "EV$" }
 })
 ```
+<img width="915" height="667" alt="Screenshot 2026-12-24 175933" src="https://github.com/user-attachments/assets/396097c5-094d-480f-ab2e-a3f98c138c62" />
+<img width="1021" height="647" alt="Screenshot 2026-12-24 175941" src="https://github.com/user-attachments/assets/b82e7705-7ccc-40e0-b841-9985b8d71054" />
+
 **Expected counts:** 2 and 2.
 
 ## Q13. Checking field existence
@@ -374,6 +398,11 @@ db.vehicles.find({
     insuranceIncluded: { $exists: false }
 })
 ```
+
+<img width="951" height="1023" alt="Screenshot 2026-12-24 180124" src="https://github.com/user-attachments/assets/8a8ded80-634a-4e11-969d-529f810bbdec" />
+<img width="915" height="692" alt="Screenshot 2026-12-24 180136" src="https://github.com/user-attachments/assets/205474e6-c3cc-49a6-86cd-ca4538a0874f" />
+<img width="971" height="801" alt="Screenshot 2026-12-24 180157" src="https://github.com/user-attachments/assets/d94aa139-1844-4b93-a7f4-3a2d491a658a" />
+
 **Expected counts:** 7 and 3.
 
 ---
@@ -388,6 +417,9 @@ db.vehicles.find(
     { vehicleId: 1, name: 1, branch: 1, _id: 0 }
 )
 ```
+
+<img width="786" height="651" alt="Screenshot 2026-12-24 181138" src="https://github.com/user-attachments/assets/94592796-bb94-4522-a056-15a2c5ad38da" />
+
 **Expected count:** 3.
 
 ## Q15. Query nested specifications
@@ -398,6 +430,8 @@ db.vehicles.find({
     "specifications.transmission": "Automatic"
 })
 ```
+<img width="1082" height="490" alt="Screenshot 2026-12-24 181257" src="https://github.com/user-attachments/assets/10e4f779-f5ac-40d6-bad0-d4ad763d0735" />
+
 **Expected:** V107 – Innova.
 
 ## Q16. Find electric vehicles with available units
@@ -408,6 +442,8 @@ db.vehicles.find({
     availableUnits: { $gte: 1 }
 }).sort({ dailyRate: 1 })
 ```
+
+
 **Expected:** V109 – Nexon EV.
 
 ## Q17. Query arrays using direct match and $all
