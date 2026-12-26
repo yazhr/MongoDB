@@ -983,13 +983,15 @@ db.vehicles.find({
     }
 })
 ```
-
+<img width="498" height="55" alt="Screenshot 2026-12-24 184906" src="https://github.com/user-attachments/assets/1963b8ca-c1fe-463a-8d04-9a3da0a1ac2d" />
 
 **Display all remaining vehicles:**
 
 ```
 db.vehicles.find().sort({ vehicleId: 1 }).pretty()
 ```
+<img width="1307" height="963" alt="Screenshot 2026-12-24 184935" src="https://github.com/user-attachments/assets/3f8d181c-125b-4dfc-b508-41d1511f56fb" />
+<img width="1048" height="888" alt="Screenshot 2026-12-24 184949" src="https://github.com/user-attachments/assets/9647df38-e1f0-4067-8af3-f9d0d969da72" />
 
 **Expected final count:** 8 documents.
 
